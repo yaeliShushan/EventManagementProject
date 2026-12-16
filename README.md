@@ -1,9 +1,6 @@
 # EventManagementProject-
 Event management system developed with React, Node.js, and MySQL
 
-📍 Developed as part of a Fullstack course project with a teammate.  
-📁 Full code available here: [View source code on GitHub](https://github.com/MimiG2005/fiinal-project) 
-
 ## 💡 About the Project  
 A full event planning system with support for:
 - Three user types: manager, supplier, client  
